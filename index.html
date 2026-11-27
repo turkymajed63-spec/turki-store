@@ -173,6 +173,33 @@ window.open(
 );
 }
 </script>
-
+<script>
+ 
+document.getElementById("orderForm")
+.addEventListener("submit",function(e){
+ 
+e.preventDefault();
+ 
+let name=document.getElementById("name").value;
+let phone=document.getElementById("phone").value;
+let product=document.getElementById("product").value;
+let quantity=document.getElementById("quantity").value;
+ 
+let message=
+`طلب جديد من المتجر
+ 
+الاسم: ${name}
+الجوال: ${phone}
+المنتج: ${product}
+الكمية: ${quantity}`;
+ 
+window.open(
+`https://wa.me/966542020098?text=${encodeURIComponent(message)}`,
+'_blank'
+);
+ 
+});
+ 
+</script>
 </body>
 </html>
