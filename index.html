@@ -318,13 +318,18 @@
     const db = firebase.firestore(); 
  
     // المنتجات (غيرها كما تشاء) 
-    const products = [ 
-      { id: 1, name: "منتج رقمي أ", duration: "شهر", price: 49 }, 
-      { id: 2, name: "منتج رقمي أ", duration: "3 أشهر", price: 99 }, 
-      { id: 3, name: "منتج رقمي أ", duration: "سنة", price: 149 }, 
-      { id: 4, name: "منتج رقمي ب", duration: "شهر", price: 39 }, 
-      { id: 5, name: "منتج رقمي ب", duration: "سنة", price: 129 }, 
-      { id: 6, name: "منتج رقمي ج", duration: "شهر", price: 59 }, 
+const products = [
+ { id: 1, name: "YouTube Premium", duration: "شهر", price: 29 },
+ { id: 2, name: "Netflix Premium", duration: "شهر", price: 49 },
+ { id: 3, name: "Spotify Premium", duration: "شهر", price: 29 },
+ { id: 4, name: "Canva Pro", duration: "شهر", price: 39 },
+ { id: 5, name: "ChatGPT Plus", duration: "شهر", price: 89 },
+ { id: 6, name: "Claude Pro", duration: "شهر", price: 79 },
+ { id: 7, name: "Copilot Pro", duration: "شهر", price: 99 },
+ { id: 8, name: "Adobe Creative Cloud", duration: "شهر", price: 149 },
+ { id: 9, name: "PlayStation Plus", duration: "3 أشهر", price: 99 },
+ { id: 10, name: "Xbox Game Pass", duration: "3 أشهر", price: 99 }
+];
     ]; 
  
     let cart = []; 
